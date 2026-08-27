@@ -1,0 +1,79 @@
+[
+  {
+    "path": "gitignore",
+    "tokens": 4,
+    "lines": 1,
+    "mtime": 1787830389.187464,
+    "hash": "8255e07bf93666a58526cfb780c967bfe3dd4ff7"
+  },
+  {
+    "path": "version.txt",
+    "tokens": 11,
+    "lines": 3,
+    "mtime": 1787830389.1895108,
+    "hash": "810e1180140ab1255afcc666a685958d16720f85"
+  },
+  {
+    "path": "release.bat",
+    "tokens": 822,
+    "lines": 95,
+    "mtime": 1787830389.193477,
+    "hash": "a419ea5505e50be3175a27d86487c0e7524f0ec8"
+  },
+  {
+    "path": "llm.md",
+    "tokens": 517,
+    "lines": 45,
+    "mtime": 1787830389.1954896,
+    "hash": "a288658ed38fc4e4e028a3a543c3ebb16188edeb"
+  },
+  {
+    "path": "go.bat",
+    "tokens": 528,
+    "lines": 82,
+    "mtime": 1787830389.1964905,
+    "hash": "5c81c9a68fef0b92e284029675761bbfe4186a1f"
+  },
+  {
+    "path": "package.json",
+    "tokens": 231,
+    "lines": 27,
+    "mtime": 1787830389.1984897,
+    "hash": "3967bc3c2ab45c2291f80fc2c101e741a7f99c53"
+  },
+  {
+    "path": "app.json",
+    "tokens": 82,
+    "lines": 15,
+    "mtime": 1787830389.1994915,
+    "hash": "ffba1dae4632f13237a24f794f62c901c27400ac"
+  },
+  {
+    "path": "README.md",
+    "tokens": 365,
+    "lines": 49,
+    "mtime": 1787830389.2004888,
+    "hash": "0a72ac1b092c3a574e00059dd116bab13e68189d"
+  },
+  {
+    "path": "concept.md",
+    "tokens": 1723,
+    "lines": 73,
+    "mtime": 1787830389.2024875,
+    "hash": "44870c8869f130f5939bb4a444a0d6f6a9883382"
+  },
+  {
+    "path": "architecture.md",
+    "tokens": 3568,
+    "lines": 334,
+    "mtime": 1787830389.2034874,
+    "hash": "0305e774c49e5bddbb26660df074a2db21b49025"
+  },
+  {
+    "path": "todo.md",
+    "tokens": 2075,
+    "lines": 134,
+    "mtime": 1787830389.2044885,
+    "hash": "f53a8cb5eec823cbc3cf1d0c105ea4b17fafed95"
+  }
+]

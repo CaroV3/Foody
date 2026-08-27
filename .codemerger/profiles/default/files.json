@@ -1,0 +1,18 @@
+{
+  "known_files": [
+    "README.md",
+    "app.json",
+    "architecture.md",
+    "concept.md",
+    "gitignore",
+    "go.bat",
+    "llm.md",
+    "package.json",
+    "project-starter.json",
+    "release.bat",
+    "todo.md",
+    "version.txt"
+  ],
+  "unknown_files": [],
+  "total_tokens": 9926
+}
